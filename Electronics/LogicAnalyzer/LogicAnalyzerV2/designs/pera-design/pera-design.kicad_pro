@@ -61,13 +61,13 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.508,
+          "min_clearance": 0.1,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.2,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_gap": 0.25,
+          "thermal_relief_spoke_width": 0.25
         }
       },
       "diff_pair_dimensions": [
@@ -80,10 +80,6 @@
       "drc_exclusions": [
         [
           "silk_overlap|125409381|80777406|d095b2e9-e18b-9ac1-1093-147a759ae85a|f844dfab-d124-2af9-7180-baadf3719641",
-          ""
-        ],
-        [
-          "silk_overlap|136034803|81024697|e7f75759-7378-f925-b235-83f2671fba3c|8fdd170a-1c56-604a-8bbf-107745e3573d",
           ""
         ]
       ],
@@ -840,13 +836,13 @@
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "DNP",
           "name": "${DNP}",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -858,31 +854,19 @@
           "group_by": false,
           "label": "MPN",
           "name": "MPN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer",
-          "name": "Manufacturer",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Name",
-          "name": "Name",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Reference-prefix",
-          "name": "Reference-prefix",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Description",
           "name": "Description",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": true
         }
       ],
       "filter_string": "",
@@ -950,7 +934,7 @@
         "uuid": "219df102-d28d-b743-245e-efc9439ef913"
       }
     ],
-    "used_designators": "H1-3",
+    "used_designators": "#PWR1-29,C1-12,H1-3,J3-4,R2,U8-11",
     "variants": []
   },
   "sheets": [
