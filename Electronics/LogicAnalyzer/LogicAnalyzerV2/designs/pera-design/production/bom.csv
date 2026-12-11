@@ -1,0 +1,13 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C10, C11, C12, C2, C3, C4, C5, C6, C7, C8, C9",0603,12,100nF,Generic
+D1,D_DO-35_SOD27_And_SOD-123,1,1N4148,C81598
+J1,PinSocket_1x02_P2.54mm_Horizontal,1,PS_1x2-HORIZ,
+"J10, J7, J8, J9",PinHeader_1x12_P2.54mm_Vertical,4,PH_1x12-VERT,
+"J11, J3, J4, J6",PinHeader_1x13_P2.54mm_Vertical,4,PH_1x13-VERT,
+J2,PinHeader_1x02_P2.54mm_Horizontal,1,PH_1x2-HORIZ,
+J5,PinHeader_1x02_P2.54mm_Vertical,1,PH_1x2-VERT,
+R1,0603,1,100K,C11702
+R2,0603,1,8K2,C25924
+"SW1, SW2",SW-TH_SS13D07VG4,2,SS13D07VG4,C2681578
+"U1, U2, U3, U4, U5, U6",TSSOP-14_4.4x5mm_P0.65mm,6,TXU0104PWR,C2938871
+U7,RaspberryPi_Pico_Common_THT,1,RP2xx_Pico_Module,C7203002
