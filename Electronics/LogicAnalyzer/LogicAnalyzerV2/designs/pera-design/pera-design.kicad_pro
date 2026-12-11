@@ -255,6 +255,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false,
@@ -945,7 +949,7 @@
         "uuid": "219df102-d28d-b743-245e-efc9439ef913"
       }
     ],
-    "used_designators": "#PWR1-39,C1-12,H1-4,J2-4,R2,SW1-2,U8-11",
+    "used_designators": "#PWR1-41,C1-12,H1-4,J2-11,R2,SW1-2,U8-11",
     "variants": []
   },
   "sheets": [
